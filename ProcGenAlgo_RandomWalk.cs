@@ -32,6 +32,24 @@ public static class ProcGenAlgo_RandomWalk
 
 public static class Direction2D {
     public static List<Vector2Int> dir = new List<Vector2Int> {
-        Vector2Int.down, Vector2Int.up, Vector2Int.right, Vector2Int.left
+        Vector2Int.up, Vector2Int.right, Vector2Int.down, Vector2Int.left
+    };
+
+    public static List<Vector2Int> diagDir = new List<Vector2Int> {
+        new Vector2Int(1,1), // Upright
+        new Vector2Int(1,-1), // Downright
+        new Vector2Int(-1,-1), // Downleft
+        new Vector2Int(-1,1), // Upleft
+    };
+
+    public static List<Vector2Int> eightDir = new List<Vector2Int> {
+        Vector2Int.up,
+        new Vector2Int(1,1), // Upright
+        Vector2Int.right,
+        new Vector2Int(1,-1), // Downright
+        Vector2Int.down,
+        new Vector2Int(-1,-1), // Downleft
+        Vector2Int.left,
+        new Vector2Int(-1,1), // Upleft
     };
 }
